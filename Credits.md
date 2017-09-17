@@ -1,4 +1,4 @@
-[Dhammapuja](https://dhammapuja.com) is the continuation of [John Nishinaga's](https://ejinjue.org/) (now Jāgaro Bhikkhu at the Abhayagiri Buddhist Monastery) project ['Dhamma Schtuff'](https://pali.ejinjue.org/).
+Dhammapuja is the continuation of [John Nishinaga's](https://ejinjue.org/) (now Jāgaro Bhikkhu at the Abhayagiri Buddhist Monastery) project ['Dhamma Schtuff'](https://pali.ejinjue.org/).
 
 ***
 
