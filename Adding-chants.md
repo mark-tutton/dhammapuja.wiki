@@ -7,7 +7,7 @@ Step 2:
  + Use the boiler code found in CHANTING_BOILER.html *TODO*
 
 Step 3:
- + Remove the audio file's meta data using ffmpeg: `ffmpeg -i INPUT.mp3 -map 0:a -codec:a copy -map_metadata -1 OUTPUt.mp3` 
+ + Remove the audio file's metadata using ffmpeg: `ffmpeg -i INPUT.mp3 -map 0:a -codec:a copy -map_metadata -1 OUTPUt.mp3` 
 
 Step 4:
  + Convert the `.mp3` file to `.ogg` by running: `ffmpeg -i INPUT.mp3 -c:a libvorbis -q:a 4 OUTPUT.ogg`
@@ -24,3 +24,5 @@ Step 6:
  + To set the line's timing use: `[00:00.0] RELEVANT LINE` *Replace 00:00.0 with the correct timing in the audio file
  + Line's can use either `.pali` or `.en`
  + To set a line as `.en`, indent the text by AT LEAST 1 space
+
+ + For reference: `[00:02.0] (Yo so) bhagavā arahaṃ sammāsambuddho`
