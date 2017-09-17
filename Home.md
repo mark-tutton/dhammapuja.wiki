@@ -57,3 +57,10 @@ The worship through ( practice of ) the Dhamma is the
 better of the two” ( A. II ).
 ```
 - http://urbandharma.org/pdf/palidict.pdf (pg. 273/402)
+
+
+***
+## Why chant?
+
+From Lion's Roar - [Why do people chant at Buddhist centers?](https://www.lionsroar.com/why-do-people-chant-at-buddhist-centers/)
+> Buddhists chant to deepen their understanding of and sense of connection to dharma concepts. Chanting is also an act of togetherness and selflessness: you’re not chanting to be heard as an individual, but to contribute to a collective voice.
