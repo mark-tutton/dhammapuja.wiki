@@ -1,4 +1,4 @@
-# Welcome to the dhammapuja wiki!
+# Welcome to the Dhammapuja wiki!
 
 
 Dhammapuja is a tool to help learn Theravadin chants. The official website is located at <https://dhammapuja.com/>
