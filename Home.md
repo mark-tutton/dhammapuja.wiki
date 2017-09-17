@@ -10,4 +10,4 @@ Dhammapuja is a tool to help learn Theravadin chants. The official website is lo
 
 + Chants
   + [Resources (Audio/Text)](https://github.com/job-talk/dhammapuja/wiki/Chanting-Resources-(Audio-&-Textual))
-  + Adding chants
+  + [Adding chants](https://github.com/job-talk/dhammapuja/wiki/Adding-chants)
