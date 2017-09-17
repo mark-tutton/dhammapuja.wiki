@@ -10,26 +10,14 @@ First:
 Second: 
  + `cd` into the materialize repo and install the development dependencies: `cd materialize && npm install`
 
-Third: 
- + Navigate to the `gruntfile.js`
+Third:
+ + Navigate to `https://github.com/job-talk/dhammapuja-materialize-gruntfile/blob/master/Gruntfile.js` and download the Gruntfile.js
 
-Fourth:
- + Under the `concat > dist > src` task comment out the following sources: `          
-          "js/modal.js",
-          "js/materialbox.js",
-          "js/tabs.js",
-          "js/tooltip.js",
-          "js/toasts.js",
-          "js/scrollspy.js",
-          "js/forms.js",
-          "js/cards.js",
-          "js/chips.js",
-          "js/pushpin.js",
-          "js/transitions.js",
-          "js/scrollFire.js",
-          "js/date_picker/picker.js",
-          "js/date_picker/picker.date.js",
-          "js/date_picker/picker.time.js",
-          "js/character_counter.js",
-          "js/carousel.js",
-          "js/tapTarget.js",`
+Fourth: 
+ + Replace Materialize's Gruntfile.js with the one just downloaded
+
+Fifth:
+ + Run `grunt monitor` to build the file
+
+Sixth:
++ The built file is located in `dist/js`
