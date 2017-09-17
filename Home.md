@@ -13,3 +13,47 @@ Dhammapuja is a tool to help learn Theravadin chants. The official website is lo
   + [Adding chants](https://github.com/job-talk/dhammapuja/wiki/Adding-chants)
 
 + [Credits](https://github.com/job-talk/dhammapuja/wiki/Credits)
+
+***
+
+
+## What does Dhammapuja mean?
+```
+Dhamma : lit. the 'bearer', constitution (or nature of a thing), norm,
+ law (jus), doctrine; justice, righteousness;
+ quality; thing, object of mind (s. āyatana) 'phenomenon'.
+
+  The Dhamma, as the liberating law discovered and proclaimed by the Buddha,
+is summed up in the 4 Noble Truths (s. sacca). It forms one of the 3 Gems
+(ti-ratana, q.v.) and one of the 10 recollections (anussati q.v.).
+
+  Dhamma, as object of the mind (dhammāyatana, s. āyatana) may be
+anything past, present or future, corporeal or mental,
+conditioned or not (cf. sankhāra, 4), real or imaginary.
+```
+- http://urbandharma.org/pdf/palidict.pdf (pg. 97/402)
+
+```
+Pūjā : (1) honour, respect, homage, (2) worship,
+devotional observances, devotional offerings; also
+offerings to monks.
+
+(1) The Mahā-mangala Sutta (Sn. 259) says that
+“Honour and respect towards those worthy of it, is
+conducive to great blessing” ( pūjā ca pūjaniyesu etaṃ mangalam uttamaṃ ). See Dhp. 195f.
+
+(2) The Buddha did not think much of mere outer
+worship. “Not thus, Ananda, is the Tathāgata respected,
+venerated, esteemed, worshipped and honoured in the
+highest degree. But, Ananda, whatsoever bhikkhu or
+bhikkhuni, lay man or lay woman, abides by the
+Teaching, lives uprightly in the Teaching, walks in the
+way of the Teaching, it is by him that the Tathāgata is
+respected, venerated, esteemed, worshipped and
+honoured in the highest degree” (D. 16). – “There are
+two kinds of worship: in a material way ( āmisa-pūjā )
+and through ( practice of ) the Dhamma ( dhamma-pūjā ).
+The worship through ( practice of ) the Dhamma is the
+better of the two” ( A. II ).
+```
+- http://urbandharma.org/pdf/palidict.pdf (pg. 273/402)
