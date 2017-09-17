@@ -22,7 +22,36 @@ Fourth:
 Fifth:
  + This will output the custom jquery file into the `dist` directory.
 
+***
+
+Exclude:
+
+- ajax
+- ajax/xhr
+- ajax/script
+- ajax/jsonp
+- deprecated
+
+
+Include:
+
+- css
+- css/showHide
+- dimensions
+- effects
+- event
+- event/alias
+- event/focusin
+- event/trigger
+- offset
+- wrap
+- core/ready
+- deferred
+- exports/global
+- exports/amd
+- sizzle
 
 ***
 
 Instructions derived from <http://thejackalofjavascript.com/custom-build-jquery/>
+
