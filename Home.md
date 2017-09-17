@@ -18,6 +18,7 @@ Dhammapuja is a tool to help learn Theravadin chants. The official website is lo
 
 
 ## What does Dhammapuja mean?
+
 ```
 Dhamma : lit. the 'bearer', constitution (or nature of a thing), norm,
  law (jus), doctrine; justice, righteousness;
@@ -31,7 +32,8 @@ is summed up in the 4 Noble Truths (s. sacca). It forms one of the 3 Gems
 anything past, present or future, corporeal or mental,
 conditioned or not (cf. sankhāra, 4), real or imaginary.
 ```
-- http://urbandharma.org/pdf/palidict.pdf (pg. 97/402)
+From http://urbandharma.org/pdf/palidict.pdf (pg. 97/402)
+
 
 ```
 Pūjā : (1) honour, respect, homage, (2) worship,
@@ -56,7 +58,7 @@ and through ( practice of ) the Dhamma ( dhamma-pūjā ).
 The worship through ( practice of ) the Dhamma is the
 better of the two” ( A. II ).
 ```
-- http://urbandharma.org/pdf/palidict.pdf (pg. 273/402)
+From http://urbandharma.org/pdf/palidict.pdf (pg. 273/402)
 
 
 ***
@@ -64,3 +66,7 @@ better of the two” ( A. II ).
 
 From Lion's Roar - [Why do people chant at Buddhist centers?](https://www.lionsroar.com/why-do-people-chant-at-buddhist-centers/)
 > Buddhists chant to deepen their understanding of and sense of connection to dharma concepts. Chanting is also an act of togetherness and selflessness: you’re not chanting to be heard as an individual, but to contribute to a collective voice.
+
+
+
+[Ajahn Brahm Regarding Chanting](https://youtu.be/7a9TRG8soYQ)
