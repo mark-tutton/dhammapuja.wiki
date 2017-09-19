@@ -3,7 +3,7 @@
 ***
 
 **Text-based Resources:**
- + [buddhism-resource](https://github.com/job-talk/buddhism-resource/tree/master/chanting) - Repo of chanting books from various Thai Forest Tradition monasteries.
+ + [buddhism-resource](https://github.com/job-talk/buddhism-resource/tree/master/chanting) - Repository of chanting books from various Thai Forest monasteries.
 
 **Audio-based Resources:**
  + [dhammatalks.org chant index](https://www.dhammatalks.org/chant_index.html) - Pali & English chants from the Metta Forest Monastery
