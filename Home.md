@@ -9,6 +9,7 @@ Dhammapuja is a tool to help learn Theravadin chants. The official website is lo
     + [Node.js](https://docs.npmjs.com/getting-started/installing-node)
     + [Gulp.js](https://gulpjs.com/)
     + [Jekyll](https://jekyllrb.com/docs/installation/)
+    + [Bundler](https://bundler.io/)
 
   + Site Specific
     + [jQuery](https://github.com/job-talk/dhammapuja/wiki/jQuery)
