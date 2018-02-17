@@ -1,4 +1,4 @@
-To minimise audio file (mp3): 
+To minimise audio file (mp3):  
 `ffmpeg -i name.mp3 -acodec libmp3lame -ac 2 -ab 64k -ar 44100 name.mp3`
 
 Remove All Metadata:  
