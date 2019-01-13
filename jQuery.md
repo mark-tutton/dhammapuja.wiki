@@ -31,7 +31,8 @@ Exclude:
 - ajax/script
 - ajax/jsonp
 - deprecated
-
+- event/focusin
+- wrap
 
 Include:
 
@@ -41,10 +42,8 @@ Include:
 - effects
 - event
 - event/alias
-- event/focusin
 - event/trigger
 - offset
-- wrap
 - core/ready
 - deferred
 - exports/global
