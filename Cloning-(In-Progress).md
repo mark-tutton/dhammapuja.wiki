@@ -4,5 +4,5 @@ Requires:
     - `npm install`
 
 - [RVM](https://rvm.io/rvm/install)  
-  - bundler `gem install bundler jekyll`
+  - bundler `gem install bundler`
     - `bundle install`
