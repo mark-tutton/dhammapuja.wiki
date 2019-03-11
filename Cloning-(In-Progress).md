@@ -1,8 +1,8 @@
 Requires:
 - Node
-  - NPM
+  - NPM  
     `npm install`
 
 - RVM
-  - bundler
+  - bundler  
     `bundle install`
