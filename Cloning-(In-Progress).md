@@ -1,8 +1,8 @@
 Requires:
-- Node
-  - NPM  
-    `npm install`
+- [Node](https://nodejs.org/en/)  
+  - NPM (included with Node.js)   
+    - `npm install`
 
-- RVM
-  - bundler  
-    `bundle install`
+- [RVM](https://rvm.io/rvm/install)  
+  - bundler `gem install bundler jekyll`
+    - `bundle install`
