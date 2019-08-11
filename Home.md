@@ -4,17 +4,6 @@
 Dhammapuja is a tool for learning Theravadin Buddhist chants. The website is located at <https://dhammapuja.com/>
 
 
-+ Dependencies 
-  + Building
-    + [Node.js](https://docs.npmjs.com/getting-started/installing-node)
-    + [Gulp.js](https://gulpjs.com/)
-    + [Jekyll](https://jekyllrb.com/docs/installation/)
-    + [Bundler](https://bundler.io/)
-
-  + Site Specific
-    + [jQuery](https://github.com/job-talk/dhammapuja/wiki/jQuery)
-    + [Materialize](https://github.com/job-talk/dhammapuja/wiki/Materialize)
-
 + Chants
   + [Resources (Audio/Text)](https://github.com/job-talk/dhammapuja/wiki/Chanting-Resources-(Audio-&-Textual))
   + [Adding chants](https://github.com/job-talk/dhammapuja/wiki/Adding-chants)
