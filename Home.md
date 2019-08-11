@@ -60,3 +60,4 @@ From the BSWA - [Chanting the Dhamma](https://bswa.org/practices/chanting-dhamma
 > The practice of chanting in Buddhism serves three main purposes. Firstly, it is a way of honouring the Buddha. Secondly, chanting is a way of reminding oneself of the Buddha's teachings. Thirdly, chanting is a way of affirming to oneself a commitment to the precepts and principles of peacefulness when practised with whole hearted attention on the words and meaning of the chanting.
 
 + [Ajahn Brahm Regarding Chanting](https://youtu.be/7a9TRG8soYQ)
++ [The Practice of Chanting in Buddhism - Bhikkhu Dhammasami](https://www.urbandharma.org/udharma2/chanting.html)
