@@ -3,13 +3,6 @@
 
 Dhammapuja is a tool for learning Theravadin Buddhist chants. The website is located at <https://dhammapuja.com/>
 
-
-+ Chants
-  + [Resources (Audio/Text)](https://github.com/job-talk/dhammapuja/wiki/Chanting-Resources-(Audio-&-Textual))
-  + [Adding chants](https://github.com/job-talk/dhammapuja/wiki/Adding-chants)
-
-+ [Credits](https://github.com/job-talk/dhammapuja/wiki/Credits)
-
 ***
 
 
